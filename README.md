@@ -1,16 +1,35 @@
-# React + Vite
+# 🌐 Achi Nguyen — Full-Stack Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal **full-stack portfolio website**, built with **React + Vite**.  
+It showcases my projects, 3D modeling work, and technical skills in **engineering, software development, and interactive design**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## React Compiler
+**Frontend**
+- React (Vite) — fast dev environment and optimized builds  
+- Tailwind CSS — modern utility-first styling  
+- Framer Motion — smooth animations and transitions  
+- Three.js + React Three Fiber — interactive 3D models and scenes  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Backend**
+- Node.js + Express — lightweight API for dynamic data  
+- MongoDB (via Mongoose) — storing project and contact data  
 
-## Expanding the ESLint configuration
+**Other Tools**
+- Git & GitHub — version control and deployment  
+- Blender / SolidWorks — for 3D modeling and mesh exports (converted to `.glb`)  
+- Vercel / Netlify — for hosting and CI/CD  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Features
+
+- 🎨 Responsive, clean, and animated UI  
+- 🧱 3D project showcases using **Three.js** (GLTF/GLB models exported from SolidWorks or Blender)  
+- 🧩 Integrated backend API for contact form or project data  
+- 🧰 Modular, component-based architecture for easy scalability  
+- 🌍 SEO-optimized with meta tags and Open Graph integration  
+
+---
